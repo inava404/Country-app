@@ -1,0 +1,113 @@
+<section class="stats shadow">
+  <!-- Pais -->
+
+  <div class="stat">
+    <div class="stat-figure text-primary text-xl">
+      {{ country().flag }}
+    </div>
+    <div class="stat-title text-xl">País</div>
+    <div class="stat-value text-primary" style="color: #adadad;">{{ country().name }}</div>
+  </div>
+
+  <!-- Población -->
+
+  <div class="stat">
+    <div class="stat-figure">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="30"
+        height="30"
+        viewBox="0 0 512 512"
+      >
+        <path
+          fill="#2b56a3"
+          d="M336 256c-20.56 0-40.44-9.18-56-25.84c-15.13-16.25-24.37-37.92-26-61c-1.74-24.62 5.77-47.26 21.14-63.76S312 80 336 80c23.83 0 45.38 9.06 60.7 25.52c15.47 16.62 23 39.22 21.26 63.63c-1.67 23.11-10.9 44.77-26 61C376.44 246.82 356.57 256 336 256m131.83 176H204.18a27.71 27.71 0 0 1-22-10.67a30.22 30.22 0 0 1-5.26-25.79c8.42-33.81 29.28-61.85 60.32-81.08C264.79 297.4 299.86 288 336 288c36.85 0 71 9 98.71 26.05c31.11 19.13 52 47.33 60.38 81.55a30.27 30.27 0 0 1-5.32 25.78A27.68 27.68 0 0 1 467.83 432M147 260c-35.19 0-66.13-32.72-69-72.93c-1.42-20.6 5-39.65 18-53.62c12.86-13.83 31-21.45 51-21.45s38 7.66 50.93 21.57c13.1 14.08 19.5 33.09 18 53.52c-2.87 40.2-33.8 72.91-68.93 72.91m65.66 31.45c-17.59-8.6-40.42-12.9-65.65-12.9c-29.46 0-58.07 7.68-80.57 21.62c-25.51 15.83-42.67 38.88-49.6 66.71a27.39 27.39 0 0 0 4.79 23.36A25.32 25.32 0 0 0 41.72 400h111a8 8 0 0 0 7.87-6.57c.11-.63.25-1.26.41-1.88c8.48-34.06 28.35-62.84 57.71-83.82a8 8 0 0 0-.63-13.39c-1.57-.92-3.37-1.89-5.42-2.89"
+        />
+      </svg>
+    </div>
+    <div class="stat-title text-xl">Población</div>
+    <div class="stat-value text-secondary" style="color: #a3652b;">
+      {{ country().population | number }}
+    </div>
+    <div class="stat-desc">Desde {{ currentYear() }}</div>
+  </div>
+
+  <!-- Región y Subregión -->
+
+  <div class="stat">
+    <div class="stat-figure">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="30"
+        height="30"
+        viewBox="0 0 100 100"
+      >
+        <path
+          fill="#8a48a0"
+          fill-rule="evenodd"
+          d="M57.5 0C47.88 0 40 7.86 40 17.451c0 1.4.17 2.76.486 4.067l-6.32 2.935l-30.613-14.22A2.5 2.5 0 0 0 2.523 10A2.5 2.5 0 0 0 0 12.5v70.29a2.5 2.5 0 0 0 1.447 2.267l31.666 14.71a2.5 2.5 0 0 0 1.076.233a2.5 2.5 0 0 0 1.032-.232l30.613-14.221l30.613 14.22A2.5 2.5 0 0 0 100 97.5V27.21a2.5 2.5 0 0 0-1.447-2.267L74.609 13.82C72.92 5.954 65.871 0 57.5 0m0 8.178c5.18 0 9.299 4.108 9.299 9.273s-4.12 9.272-9.299 9.272c-5.18 0-9.299-4.107-9.299-9.272s4.12-9.273 9.299-9.273M5 16.418l27.275 12.67l.371 64.95L5 81.192zm69.873 3.037L95 28.805v64.777L67.322 80.725l-.258-45.018l5.977-10.17c.271-.49.484-1.011.67-1.545a17.3 17.3 0 0 0 1.162-4.537m-32.506 6.703c.26.446.531.883.828 1.303l12.17 21.035c1.704 2.227 2.837 1.804 4.254-.117l4.475-7.615l.228 39.97l-28.676 13.323l-.369-64.606z"
+          color="#2fa32b"
+        />
+      </svg>
+    </div>
+    <div class="stat-title text-xl">Region</div>
+    <div class="stat-value text-secondary" style="color: #a04887;">{{ country().region }}</div>
+    <div class="stat-desc">Sub Región: {{ country().subregion }}</div>
+  </div>
+
+  <!-- Área -->
+
+  <div class="stat">
+    <div class="stat-figure">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="35"
+        height="35"
+        viewBox="0 0 256 256"
+      >
+        <path
+          fill="#a5a725"
+          d="M116 80a12 12 0 1 1 12 12a12 12 0 0 1-12-12m-18.92 67.73C78.05 127.35 68 103.93 68 80a60 60 0 0 1 120 0c0 23.93-10.05 47.35-29.08 67.73A136.5 136.5 0 0 1 130 171.47a4 4 0 0 1-4 0a136.5 136.5 0 0 1-28.92-23.74M76 80c0 47.09 42.25 77 52 83.3c9.75-6.28 52-36.21 52-83.3a52 52 0 0 0-104 0m125.38 71.38a4 4 0 0 0-2.76 7.51c18.67 6.89 29.38 16 29.38 25.11c0 17.39-40.18 36-100 36S28 201.39 28 184c0-9.07 10.71-18.22 29.38-25.11a4 4 0 0 0-2.76-7.51C32.29 159.62 20 171.21 20 184c0 12.46 11.73 23.83 33 32c20.09 7.73 46.72 12 75 12s54.89-4.25 75-12c21.29-8.19 33-19.56 33-32c0-12.79-12.29-24.38-34.62-32.62"
+        />
+      </svg>
+    </div>
+    <div class="stat-title text-xl">Área</div>
+    <div class="stat-value text-primary" style="color: #a72525;">{{ country().area }}</div>
+  </div>
+
+  <!-- Zona Horaria -->
+
+  <div class="stat">
+    <div class="stat-figure">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="35"
+        height="35"
+        viewBox="0 0 35 35"
+      >
+        <path
+          fill="#d1d2d0"
+          d="M12 20a8 8 0 0 0 8-8a8 8 0 0 0-8-8a8 8 0 0 0-8 8a8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10a10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67l-.75 1.23L11 13V7z"
+        />
+      </svg>
+    </div>
+    <div class="stat-title text-xl">Zonas Horarias</div>
+    <div class="stat-value text-3xl" style="color: #d1d2d0;">{{ country().timezones }}</div>
+  </div>
+</section>
+
+<!-- Bandera -->
+
+<section class="diff aspect-16/9" tabindex="0">
+  <div class="diff-item-1" role="img" tabindex="0">
+    <img [alt]="country().name" [src]="country().flagSvg" />
+  </div>
+  <div class="diff-item-2" role="img">
+    <img
+      class="blur brightness-70"
+      [alt]="country().name"
+      [src]="country().flagSvg"
+    />
+  </div>
+  <div class="diff-resizer"></div>
+</section>
